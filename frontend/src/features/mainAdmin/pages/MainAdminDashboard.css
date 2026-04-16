@@ -1,0 +1,54 @@
+.main-admin-dashboard {
+  background: var(--gradient-bg);
+  color: var(--text-primary);
+  font-family: var(--font-family);
+  min-height: 100vh;
+}
+
+.main-admin-dashboard h1,
+.main-admin-dashboard h2,
+.main-admin-dashboard h3,
+.main-admin-dashboard h4,
+.main-admin-dashboard h5,
+.main-admin-dashboard h6,
+.main-admin-dashboard p,
+.main-admin-dashboard span,
+.main-admin-dashboard div {
+  color: var(--text-primary);
+}
+
+.main-admin-dashboard input,
+.main-admin-dashboard select,
+.main-admin-dashboard textarea {
+  color: var(--text-primary);
+  background-color: var(--surface);
+  border: 1px solid rgba(74, 144, 226, 0.2);
+}
+
+.main-admin-dashboard input:focus,
+.main-admin-dashboard select:focus,
+.main-admin-dashboard textarea:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(74, 144, 226, 0.1);
+}
+
+.main-admin-dashboard button {
+  color: var(--text-primary);
+  background-color: var(--surface);
+  border: 1px solid rgba(74, 144, 226, 0.2);
+}
+
+.main-admin-dashboard button:hover {
+  background-color: rgba(74, 144, 226, 0.1);
+  border-color: var(--primary);
+}
+
+.main-admin-dashboard label {
+  color: var(--text-secondary);
+}
+
+.main-admin-dashboard option {
+  color: var(--text-primary);
+  background: var(--surface);
+}

@@ -1,0 +1,54 @@
+.hospital-admin-dashboard {
+  background: var(--gradient-bg);
+  color: var(--text-primary);
+  font-family: var(--font-family);
+  min-height: 100vh;
+}
+
+.hospital-admin-dashboard h1,
+.hospital-admin-dashboard h2,
+.hospital-admin-dashboard h3,
+.hospital-admin-dashboard h4,
+.hospital-admin-dashboard h5,
+.hospital-admin-dashboard h6,
+.hospital-admin-dashboard p,
+.hospital-admin-dashboard span,
+.hospital-admin-dashboard div {
+  color: var(--text-primary);
+}
+
+.hospital-admin-dashboard input,
+.hospital-admin-dashboard select,
+.hospital-admin-dashboard textarea {
+  color: var(--text-primary);
+  background-color: var(--surface);
+  border: 1px solid rgba(74, 144, 226, 0.2);
+}
+
+.hospital-admin-dashboard input:focus,
+.hospital-admin-dashboard select:focus,
+.hospital-admin-dashboard textarea:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(74, 144, 226, 0.1);
+}
+
+.hospital-admin-dashboard button {
+  color: var(--text-primary);
+  background-color: var(--surface);
+  border: 1px solid rgba(74, 144, 226, 0.2);
+}
+
+.hospital-admin-dashboard button:hover {
+  background-color: rgba(74, 144, 226, 0.1);
+  border-color: var(--primary);
+}
+
+.hospital-admin-dashboard label {
+  color: var(--text-secondary);
+}
+
+.hospital-admin-dashboard option {
+  color: var(--text-primary);
+  background: var(--surface);
+}
