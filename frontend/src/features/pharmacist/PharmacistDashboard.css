@@ -1,0 +1,54 @@
+.pharmacist-dashboard {
+  background: var(--gradient-bg);
+  color: var(--text-primary);
+  font-family: var(--font-family);
+  min-height: 100vh;
+}
+
+.pharmacist-dashboard h1,
+.pharmacist-dashboard h2,
+.pharmacist-dashboard h3,
+.pharmacist-dashboard h4,
+.pharmacist-dashboard h5,
+.pharmacist-dashboard h6,
+.pharmacist-dashboard p,
+.pharmacist-dashboard span,
+.pharmacist-dashboard div {
+  color: var(--text-primary);
+}
+
+.pharmacist-dashboard input,
+.pharmacist-dashboard select,
+.pharmacist-dashboard textarea {
+  color: var(--text-primary);
+  background-color: var(--surface);
+  border: 1px solid rgba(74, 144, 226, 0.2);
+}
+
+.pharmacist-dashboard input:focus,
+.pharmacist-dashboard select:focus,
+.pharmacist-dashboard textarea:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(74, 144, 226, 0.1);
+}
+
+.pharmacist-dashboard button {
+  color: var(--text-primary);
+  background-color: var(--surface);
+  border: 1px solid rgba(74, 144, 226, 0.2);
+}
+
+.pharmacist-dashboard button:hover {
+  background-color: rgba(74, 144, 226, 0.1);
+  border-color: var(--primary);
+}
+
+.pharmacist-dashboard label {
+  color: var(--text-secondary);
+}
+
+.pharmacist-dashboard option {
+  color: var(--text-primary);
+  background: var(--surface);
+}

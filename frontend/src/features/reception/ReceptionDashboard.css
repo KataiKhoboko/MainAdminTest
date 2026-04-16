@@ -1,0 +1,54 @@
+.reception-dashboard {
+  background: var(--gradient-bg);
+  color: var(--text-primary);
+  font-family: var(--font-family);
+  min-height: 100vh;
+}
+
+.reception-dashboard h1,
+.reception-dashboard h2,
+.reception-dashboard h3,
+.reception-dashboard h4,
+.reception-dashboard h5,
+.reception-dashboard h6,
+.reception-dashboard p,
+.reception-dashboard span,
+.reception-dashboard div {
+  color: var(--text-primary);
+}
+
+.reception-dashboard input,
+.reception-dashboard select,
+.reception-dashboard textarea {
+  color: var(--text-primary);
+  background-color: var(--surface);
+  border: 1px solid rgba(74, 144, 226, 0.2);
+}
+
+.reception-dashboard input:focus,
+.reception-dashboard select:focus,
+.reception-dashboard textarea:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(74, 144, 226, 0.1);
+}
+
+.reception-dashboard button {
+  color: var(--text-primary);
+  background-color: var(--surface);
+  border: 1px solid rgba(74, 144, 226, 0.2);
+}
+
+.reception-dashboard button:hover {
+  background-color: rgba(74, 144, 226, 0.1);
+  border-color: var(--primary);
+}
+
+.reception-dashboard label {
+  color: var(--text-secondary);
+}
+
+.reception-dashboard option {
+  color: var(--text-primary);
+  background: var(--surface);
+}

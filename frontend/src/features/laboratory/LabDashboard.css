@@ -1,0 +1,54 @@
+.lab-dashboard {
+  background: var(--gradient-bg);
+  color: var(--text-primary);
+  font-family: var(--font-family);
+  min-height: 100vh;
+}
+
+.lab-dashboard h1,
+.lab-dashboard h2,
+.lab-dashboard h3,
+.lab-dashboard h4,
+.lab-dashboard h5,
+.lab-dashboard h6,
+.lab-dashboard p,
+.lab-dashboard span,
+.lab-dashboard div {
+  color: var(--text-primary);
+}
+
+.lab-dashboard input,
+.lab-dashboard select,
+.lab-dashboard textarea {
+  color: var(--text-primary);
+  background-color: var(--surface);
+  border: 1px solid rgba(74, 144, 226, 0.2);
+}
+
+.lab-dashboard input:focus,
+.lab-dashboard select:focus,
+.lab-dashboard textarea:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(74, 144, 226, 0.1);
+}
+
+.lab-dashboard button {
+  color: var(--text-primary);
+  background-color: var(--surface);
+  border: 1px solid rgba(74, 144, 226, 0.2);
+}
+
+.lab-dashboard button:hover {
+  background-color: rgba(74, 144, 226, 0.1);
+  border-color: var(--primary);
+}
+
+.lab-dashboard label {
+  color: var(--text-secondary);
+}
+
+.lab-dashboard option {
+  color: var(--text-primary);
+  background: var(--surface);
+}
